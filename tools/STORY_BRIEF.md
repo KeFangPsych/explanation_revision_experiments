@@ -1,6 +1,6 @@
 # Shared brief for writing vignette scripts (for subagents)
 
-Root folder: /Users/guanruijia/Desktop/SIL/Complexity_prior/vivid_vignettes
+This is the brief that was given to the agents that wrote the vignette 2–6 scripts. Paths below are relative to the folder that holds the story folders (now `explanation_revision_pilot2/`); vignette 1 is in `explanation_revision_pilot1/` at the repository root.
 
 ## The gold-standard template
 `explanation_revision_pilot1/explanation_revision_pilot1_vignette1_script.md` (vignette 1, the heat organism / Bioenergy story) is the version the researchers are happy with. READ ALL OF IT FIRST, and look at a few of its images in `explanation_revision_pilot1/explanation_revision_pilot1_vignette1_images/` to see the visual style. Your script must mirror it section by section, with the same headings, the same design table, the same 8 conditions (Order x Complexity x Evidence/goal-relevance), the same message-bubble conventions (block quotes "From <Company> to your team", "From your team to <Company>", "Lab report from your team's lab"), the same page breaks, the same underlined (<ins>) surprise text logic, the same "Picture note", the same question tables (Main / Pilot / Alternative) with every question re-worded for your story, the same presentation-order notes, and the same randomization and timing summary table (with data-column names adapted, e.g. `anomaly` values).

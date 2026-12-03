@@ -1,6 +1,6 @@
 """Generate missing vignette figures with Codex image generation.
 
-Usage: python3 -I gen_figures.py <vivid_vignettes root> <out root> <phase 1|2> [--only NAME ...] [--force]
+Usage: python3 -I tools/gen_figures.py <repo root> <out root> <phase 1|2> [--only NAME ...] [--force]
 Images land in <out>/<folder>/<imgdir>/<name>.png. Existing outputs are skipped unless --force.
 """
 import os
@@ -17,11 +17,11 @@ NOTES = json.load(open(os.environ["FIG_NOTES"])) if os.environ.get("FIG_NOTES") 
 PILOT = os.path.join(ROOT, "explanation_revision_pilot1", "explanation_revision_pilot1_vignette1_images")
 
 STORIES = [
-    ("vignette2_construction", "vignette2_images", "vignette2_construction_script.md"),
-    ("vignette3_pharmacy", "vignette3_images", "vignette3_pharmacy_script.md"),
-    ("vignette4_crop_yield", "vignette4_images", "vignette4_crop_yield_script.md"),
-    ("vignette5_water_supply", "vignette5_images", "vignette5_water_supply_script.md"),
-    ("vignette6_velori", "vignette6_images", "vignette6_velori_script.md"),
+    ("explanation_revision_pilot2/vignette2_construction", "vignette2_images", "vignette2_construction_script.md"),
+    ("explanation_revision_pilot2/vignette3_pharmacy", "vignette3_images", "vignette3_pharmacy_script.md"),
+    ("explanation_revision_pilot2/vignette4_crop_yield", "vignette4_images", "vignette4_crop_yield_script.md"),
+    ("explanation_revision_pilot2/vignette5_water_supply", "vignette5_images", "vignette5_water_supply_script.md"),
+    ("explanation_revision_pilot2/vignette6_velori", "vignette6_images", "vignette6_velori_script.md"),
 ]
 
 

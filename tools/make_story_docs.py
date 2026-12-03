@@ -1,6 +1,6 @@
 """Build a human-readable story document (docx-style) from each vignette script.
 
-Usage: python3 make_story_docs.py <vivid_vignettes root> <output root>
+Usage: python3 tools/make_story_docs.py <repo root> <output root>
 Output mirrors the folder layout: <out>/<folder>/<prefix>_story.md
 """
 import os
@@ -13,15 +13,15 @@ STORIES = [
     # folder, script prefix, image folder, title
     ("explanation_revision_pilot1", "explanation_revision_pilot1_vignette1",
      "explanation_revision_pilot1_vignette1_images", "Vignette 1: Heat organism (pilot 1)"),
-    ("vignette2_construction", "vignette2_construction", "vignette2_images",
+    ("explanation_revision_pilot2/vignette2_construction", "vignette2_construction", "vignette2_images",
      "Vignette 2: Alien construction material"),
-    ("vignette3_pharmacy", "vignette3_pharmacy", "vignette3_images",
+    ("explanation_revision_pilot2/vignette3_pharmacy", "vignette3_pharmacy", "vignette3_images",
      "Vignette 3: Alien fungus medicine"),
-    ("vignette4_crop_yield", "vignette4_crop_yield", "vignette4_images",
+    ("explanation_revision_pilot2/vignette4_crop_yield", "vignette4_crop_yield", "vignette4_images",
      "Vignette 4: Crop yield"),
-    ("vignette5_water_supply", "vignette5_water_supply", "vignette5_images",
+    ("explanation_revision_pilot2/vignette5_water_supply", "vignette5_water_supply", "vignette5_images",
      "Vignette 5: Water supply"),
-    ("vignette6_velori", "vignette6_velori", "vignette6_images",
+    ("explanation_revision_pilot2/vignette6_velori", "vignette6_velori", "vignette6_images",
      "Vignette 6: Velori (alien society)"),
 ]
 
