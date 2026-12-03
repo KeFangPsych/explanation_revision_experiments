@@ -8,3 +8,8 @@ __pycache__/
 *.synctex.gz
 *.fdb_latexmk
 *.fls
+
+# Local-only: image backups, source Word docs, Claude worktrees
+.claude/
+_image_backups/
+*.docx
